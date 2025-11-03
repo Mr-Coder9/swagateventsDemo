@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core System Colors */
+    --color-background: #0A0A0A; /* rich-black */
+    --color-foreground: #FFFFFF; /* white */
+    --color-border: rgba(255, 215, 0, 0.2); /* golden-border */
+    --color-input: #1F1F1F; /* dark-surface */
+    --color-ring: #FFD700; /* gold */
+    
+    /* Card & Surface Colors */
+    --color-card: #1F1F1F; /* dark-surface */
+    --color-card-foreground: #FFFFFF; /* white */
+    --color-popover: #1A1A1A; /* charcoal */
+    --color-popover-foreground: #F5F5F5; /* off-white */
+    
+    /* Text Hierarchy Colors */
+    --color-muted: #1A1A1A; /* charcoal */
+    --color-muted-foreground: #C0C0C0; /* silver */
+    
+    /* Brand Colors */
+    --color-primary: #000000; /* black */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #1A1A1A; /* charcoal */
+    --color-secondary-foreground: #F5F5F5; /* off-white */
+    
+    /* Action Colors */
+    --color-accent: #FFD700; /* gold */
+    --color-accent-foreground: #000000; /* black */
+    --color-destructive: #EF4444; /* red-500 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Status Colors */
+    --color-success: #4ADE80; /* green-400 */
+    --color-success-foreground: #000000; /* black */
+    --color-warning: #F59E0B; /* amber-500 */
+    --color-warning-foreground: #000000; /* black */
+    --color-error: #EF4444; /* red-500 */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    /* Purple Neon Highlight */
+    --color-neon: #8A2BE2; /* blue-violet */
+    --color-neon-foreground: #FFFFFF; /* white */
+    
+    /* Text Hierarchy */
+    --color-text-primary: #FFFFFF; /* white */
+    --color-text-secondary: #B8B8B8; /* light-gray */
+    
+    /* Golden Glow Effects */
+    --golden-glow: 0 0 20px rgba(255, 215, 0, 0.3);
+    --golden-glow-subtle: 0 4px 20px rgba(255, 215, 0, 0.15);
+    --golden-border: 1px solid rgba(255, 215, 0, 0.2);
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+  }
+  
+  .font-headline {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .font-cta {
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  .font-accent {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  
+  /* Golden Glow Utilities */
+  .golden-glow {
+    box-shadow: var(--golden-glow);
+  }
+  
+  .golden-glow-subtle {
+    box-shadow: var(--golden-glow-subtle);
+  }
+  
+  .golden-border {
+    border: var(--golden-border);
+  }
+  
+  /* Glassmorphic Effects */
+  .glassmorphic {
+    backdrop-filter: blur(20px);
+    background: rgba(255, 215, 0, 0.1);
+    border: var(--golden-border);
+  }
+  
+  /* Animation Utilities */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-pulse-golden {
+    animation: pulse-golden 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
+  @keyframes pulse-golden {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7);
+    }
+    70% {
+      box-shadow: 0 0 0 10px rgba(255, 215, 0, 0);
+    }
+  }
+  
+  /* Smooth Transitions */
+  .transition-luxury {
+    transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .transition-cinematic {
+    transition: all 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
